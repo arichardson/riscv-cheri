@@ -222,7 +222,7 @@ When the hart is in debug mode, the _RISC-V Debug Specification_ does not specif
 how the `pc` is updated, and says that PC-relative instructions may be illegal. This concept
 is extended to include any instruction which reads or updates PC, which refers to
 all jumps, conditional branches and `AUIPC`. The exceptions are `{MODESW_CAP}` and `{MODESW_INT}`,
-which _are_ supported if {cheri_default_ext_name} is implemented, see <<drootc>>
+which _are_ supported if {cheri_default_ext_name} is implemented, see <<section_hybrid_debug_integration>>
 for details.
 
 As a result, the value of the `pc` and its metadata are UNSPECIFIED in debug mode according to this specification.
@@ -354,8 +354,7 @@ Root Data capability with an unchanged address.
 
 NOTE: If the Root Data capability does not cover all of memory then `ddc` must be updated using the semantics of `{SCADDR}`.
 
-When debug mode is exited by executing <<DRET_CHERI>>, the hart's `ddc` is updated to the capability stored in <<dddc>>.
-When debug mode is exited the hart's `ddc` is updated to the capability stored in <<dddc>>, which may have been updated by the debugger.
+When debug mode is exited (e.g., by executing <<DRET_CHERI>>), the hart's `ddc` is updated to the capability stored in <<dddc>>, which may have been updated by the debugger.
 A debugger may write <<dddc>> to change the hart's context.
 
 As shown in xref:CSR_exevectors_d[xrefstyle=short], <<dddc>> is a data pointer,
