@@ -15,7 +15,7 @@ include::wavedrom/dret.adoc[]
 Description::
 `DRET` returns from debug mode.
 It unseals <<dpc_y>> if it is sealed as a {sentry_cap_uc} and writes the result into the `pc`.
-It also restores `ddc` from <<dddc>>.
+If {cheri_default_ext_name} is implemented, it also restores `ddc` from <<dddc>>.
 
 NOTE: The `DRET` instruction is a documented method of exiting debug mode.
 However, it is a pseudoinstruction that technically does not execute from the program buffer or memory.
