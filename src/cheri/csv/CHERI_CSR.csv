@@ -17,6 +17,6 @@
 "drootcsel","Sdext","DXLEN","0x7bd","D","DRW","0","WARL.","WARL.","","","","Multiplexing selector for <<drootc>>","v1"
 "drootc","Sdext","YLEN","0x7be","D","DRW","Root Executable","Unchanged (writes ignored).","Unchanged (writes ignored).","","","","Source of authority in debug mode, writes are ignored","v1"
 "mtidc","{cheri_priv_m_ext}","YLEN","0x37f","M","Read: M, Write: M, <<asr_perm>>","tag=0, otherwise specified by the platform","Existing capability updated with <<SCADDR>>.","Input capability.","","","","Machine Thread ID","v1"
-"vstidc","{cheri_base_ext_name}","YLEN","0x27f","H","Read: VS, Write: VS, <<asr_perm>>","tag=0, otherwise specified by the platform","Existing capability updated with <<SCADDR>>.","Input capability.","","","","Virtual supervisor Thread ID","post-v1"
+"vstidc","H","YLEN","0x27f","VS","HRW, <<asr_perm>>","tag=0, otherwise specified by the platform","Existing capability updated with <<SCADDR>>.","Input capability.","","","","Virtual supervisor Thread ID","post-v1"
 "stidc","{cheri_priv_s_ext}","YLEN","0x17f","S","Read: S, Write: S, <<asr_perm>>","tag=0, otherwise specified by the platform","Existing capability updated with <<SCADDR>>.","Input capability.","","","","Supervisor Thread ID","v1"
 "utidc","{cheri_base_ext_name}","YLEN","0x07f","U","Read: U, Write: U, <<asr_perm>>","tag=0, otherwise UNSPECIFIED","Existing capability updated with <<SCADDR>>.","Input capability.","","","","User Thread ID","v1"
